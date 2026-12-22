@@ -62,3 +62,4 @@ Set the trigger mode before you touch the curve, every single time. New users go
 Soundtoys and Panman are trademarks of Soundtoys, Inc. This page is an independent write-up and is not affiliated with or endorsed by Soundtoys. Plugin behaviour and available controls may differ between versions.
 
 <!-- m:b1201c76e0 -->
+
